@@ -1,0 +1,107 @@
+# ==============================================================================
+# Comprehensive .gitignore for Local AI Workstation (with ComfyUI)
+# ==============================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Virtual Environments ---
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- IDEs and Editors ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+.directory
+
+# --- Windows OS System ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# --- SQLite Databases & Temp Files ---
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+local_ai_workstation/data/*.db
+local_ai_workstation/data/*.sqlite3
+local_ai_workstation/data/*.sqlite3-journal
+local_ai_workstation/data/*.sqlite3-wal
+local_ai_workstation/data/*.sqlite3-shm
+
+# --- Log Files ---
+*.log
+comfyui.log
+
+# --- PyInstaller / Executable Builds ---
+*.manifest
+*.spec
+/build/
+/build_fixed/
+/build_ui_v3/
+/dist/
+/dist_fixed/
+/dist_ui_v3/
+
+# --- Workstation Outputs & Cache ---
+/output/*
+!/output/.gitkeep
+local_ai_workstation/data/local_ai_workstation.ico
+
+# --- Machine Learning & AI Model Assets ---
+# Exclude giant multi-gigabyte checkpoints, weights, and ComfyUI clones
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+*.pb
+*.weights
+/models/
+/[Cc]omfy[Uu][Ii]/
+/[Cc]omfy[Uu][Ii]-*/
